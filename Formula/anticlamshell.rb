@@ -1,5 +1,5 @@
 class Anticlamshell < Formula
-  desc "Sleep a MacBook the moment its lid closes, even with an external display"
+  desc "Makes your MacBook sleep when its lid closes with an external display attached"
   homepage "https://github.com/franciscolourenco/anticlamshell"
   url "https://github.com/franciscolourenco/anticlamshell/archive/refs/tags/v0.1.0.tar.gz"
   sha256 "d0bc7fc30ada639c1ff224eb89767966409e9c72a97315c04c6fa60ea65f9c9e"
@@ -27,6 +27,6 @@ class Anticlamshell < Formula
 
   test do
     assert_match version.to_s, shell_output("#{bin}/anticlamshell --version")
-    assert_match "sleep on lid close", shell_output("#{bin}/anticlamshell --help")
+    assert_match "--check", shell_output("#{bin}/anticlamshell --help")
   end
 end

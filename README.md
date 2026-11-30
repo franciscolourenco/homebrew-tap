@@ -6,7 +6,7 @@
 
 | Formula | Description |
 |---|---|
-| [anticlamshell](https://github.com/franciscolourenco/anticlamshell) | Put your MacBook to sleep the moment you close the lid, even with an external display attached. |
+| [anticlamshell](https://github.com/franciscolourenco/anticlamshell) | Makes your MacBook go to sleep when you close the lid while an external display is attached. |
 
 ## Usage
 
